@@ -1,5 +1,11 @@
 # The Style Collective
 
+**GitHub Pages URL (after the first deployment):** [The Style Collective](https://prernaingale501-bit.github.io/the-style-collective/)
+
+GitHub Pages deploys from the `main` branch through GitHub Actions. To activate the first
+deployment, open **Settings → Pages** in the repository and set **Build and deployment → Source**
+to **GitHub Actions**. Later pushes to `main` deploy automatically.
+
 Build a complete, production-ready, premium multi-vendor fashion e-commerce marketplace.
 
 PROJECT TYPE:
